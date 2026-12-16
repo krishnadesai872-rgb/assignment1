@@ -133,7 +133,8 @@ The test suite covers:
 
 - `SeatHoldConcurrencyTest`: 100 concurrent requests for one seat; exactly one hold succeeds.
 - `HoldExpiryTest`: an expired hold releases its seat and cannot be booked.
-- `BookingServiceTest`: successful payment, failed payment seat release, idempotent retry, and all-or-nothing multi-seat hold behavior.
+- `BookingServiceTest`: successful payment, failed payment seat release, idempotent retry (including concurrent retry), and all-or-nothing multi-seat hold behavior.
+- `PaymentServiceTest`: simulated downstream payment timeout is surfaced as a failed payment result.
 
 ## 9. Known limitations and what I would do next
 
